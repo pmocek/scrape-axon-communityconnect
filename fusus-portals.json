@@ -1392,6 +1392,22 @@
     "image": "https://cdn.swell.store/fusus-atlanta/6a6103ed06e0c80012265d97/53d27679e934994059c2b363525648d6"
   },
   {
+    "id": "davie",
+    "title": "Connect Davie",
+    "url": "https://connectdavie.org",
+    "location": {
+      "city": "Davie",
+      "state": "FL",
+      "coords": {
+        "lat": 26.10535,
+        "lng": -80.28052
+      }
+    },
+    "registry": "https://daviepdfl.fususregistry.com/camera-registry",
+    "org": "daviepdfl",
+    "image": "https://cdn.swell.store/fusus-atlanta/6ad11e2a269e5600126a75b8/2e4755d23036abfd097a2dfa67a134e1"
+  },
+  {
     "id": "daytona-beach",
     "title": "Connect Daytona Beach Shores",
     "url": "https://connectdbs.org",
@@ -1568,9 +1584,9 @@
     "image": "https://cdn.schema.io/fusus-atlanta/636e794da29dfe0012fa3232/7d08b18f70d224342f9eeb068cde2185?width=1600&height=800"
   },
   {
-    "id": "martin-co",
+    "id": "martin-co-reg",
     "title": "Connect Martin County",
-    "url": "https://martinconnect.org",
+    "url": "https://martinconnectregistry.org",
     "location": {
       "city": "Martin County",
       "state": "FL",
@@ -1584,9 +1600,9 @@
     "image": "https://cdn.swell.store/fusus-atlanta/66f32329bd349000124b8f2e/9adf72d16629f7ee20c9e55ffc5b4c9c/background.jpg"
   },
   {
-    "id": "martin-co-reg",
+    "id": "martin-co",
     "title": "Connect Martin County",
-    "url": "https://martinconnectregistry.org",
+    "url": "https://martinconnect.org",
     "location": {
       "city": "Martin County",
       "state": "FL",
@@ -2894,22 +2910,6 @@
     "registry": "https://kansascitykspd.fususregistry.com/camera-registry",
     "org": "kansascitykspd",
     "image": "https://cdn.swell.store/fusus-atlanta/66edca57aec57a0012714bda/fc8e3981ec51df1402cfc6d0d7a52a30/background-1.jpg"
-  },
-  {
-    "id": "lawrence",
-    "title": "Connect Lawrence",
-    "url": "https://connectlawrence.org",
-    "location": {
-      "city": "Lawrence",
-      "state": "KS",
-      "coords": {
-        "lat": 38.97678,
-        "lng": -95.31073
-      }
-    },
-    "registry": "https://lawrencepdks.fususregistry.com/camera-registry",
-    "org": "lawrencepdks",
-    "image": "https://cdn.swell.store/fusus-atlanta/684c31834b5858001120ba60/36dbb95f6de211613cc517f8d8ac8dc9?width=1500&height=600"
   },
   {
     "id": "leavenworth",

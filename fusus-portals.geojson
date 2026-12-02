@@ -1746,6 +1746,26 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
+          -80.28052,
+          26.10535
+        ]
+      },
+      "properties": {
+        "id": "davie",
+        "title": "Connect Davie",
+        "url": "https://connectdavie.org",
+        "city": "Davie",
+        "state": "FL",
+        "registry": "https://daviepdfl.fususregistry.com/camera-registry",
+        "org": "daviepdfl",
+        "image": "https://cdn.swell.store/fusus-atlanta/6ad11e2a269e5600126a75b8/2e4755d23036abfd097a2dfa67a134e1"
+      }
+    },
+    {
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
           -80.97754,
           29.1661
         ]
@@ -1971,9 +1991,9 @@
         ]
       },
       "properties": {
-        "id": "martin-co",
+        "id": "martin-co-reg",
         "title": "Connect Martin County",
-        "url": "https://martinconnect.org",
+        "url": "https://martinconnectregistry.org",
         "city": "Martin County",
         "state": "FL",
         "registry": "https://martincountyso.fususregistry.com/camera-registry",
@@ -1991,9 +2011,9 @@
         ]
       },
       "properties": {
-        "id": "martin-co-reg",
+        "id": "martin-co",
         "title": "Connect Martin County",
-        "url": "https://martinconnectregistry.org",
+        "url": "https://martinconnect.org",
         "city": "Martin County",
         "state": "FL",
         "registry": "https://martincountyso.fususregistry.com/camera-registry",
@@ -3619,26 +3639,6 @@
         "registry": "https://kansascitykspd.fususregistry.com/camera-registry",
         "org": "kansascitykspd",
         "image": "https://cdn.swell.store/fusus-atlanta/66edca57aec57a0012714bda/fc8e3981ec51df1402cfc6d0d7a52a30/background-1.jpg"
-      }
-    },
-    {
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          -95.31073,
-          38.97678
-        ]
-      },
-      "properties": {
-        "id": "lawrence",
-        "title": "Connect Lawrence",
-        "url": "https://connectlawrence.org",
-        "city": "Lawrence",
-        "state": "KS",
-        "registry": "https://lawrencepdks.fususregistry.com/camera-registry",
-        "org": "lawrencepdks",
-        "image": "https://cdn.swell.store/fusus-atlanta/684c31834b5858001120ba60/36dbb95f6de211613cc517f8d8ac8dc9?width=1500&height=600"
       }
     },
     {
