@@ -1,15 +1,15 @@
 {
   "id": "b810a3c5-6148-4b60-b637-ecec7ffe6be5",
-  "name": "Kent County SD - MI",
+  "name": "Kent County Sheriffs Office - MI",
   "publicName": "KENT COUNTY SO",
   "logoUrl": "https://fususone-storage-prod-fusus-com.s3-fips.us-gov-west-1.amazonaws.com/kent%20county%20sd%20-%20mi/logos/cf3b308f-45a3-401f-8665-7ac88dfa8784.jpg",
   "supportUrl": null,
   "settings": {
-    "timezone": "America/Detroit",
+    "timezone": "America/New_York",
     "allowSsss": true,
     "isSsssTipAnonymous": false,
     "splashScreenFilename": null,
-    "city": null,
+    "city": "Grand Rapids",
     "state": "MI"
   },
   "mou": {
