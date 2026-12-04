@@ -5,7 +5,7 @@
   "logoUrl": "https://fususone-storage-prod-fusus-com.s3-fips.us-gov-west-1.amazonaws.com/caldwell%20police%20dept.%20-%20id/logos/923c6c71-9fd3-46b2-992f-cd0042a3ecc8.PNG",
   "supportUrl": null,
   "settings": {
-    "timezone": "America/Boise",
+    "timezone": "America/Denver",
     "allowSsss": true,
     "isSsssTipAnonymous": false,
     "splashScreenFilename": null,
