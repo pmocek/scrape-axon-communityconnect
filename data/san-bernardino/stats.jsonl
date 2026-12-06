@@ -54,3 +54,4 @@
 {"ts": "2026-11-11T14:33:23.848438Z", "totalRegisteredCameras": 165, "totalIntegratedCameras": 695, "totalOwnedCameras": 574, "totalSharedCameras": 121, "totalMaxCameras": 6000, "subscribedCameras": 466}
 {"ts": "2026-11-12T15:26:30.816543Z", "totalRegisteredCameras": 165, "totalIntegratedCameras": 711, "totalOwnedCameras": 590, "totalSharedCameras": 121, "totalMaxCameras": 6000, "subscribedCameras": 482}
 {"ts": "2026-11-13T14:43:38.871535Z", "totalRegisteredCameras": 165, "totalIntegratedCameras": 722, "totalOwnedCameras": 596, "totalSharedCameras": 126, "totalMaxCameras": 6000, "subscribedCameras": 485}
+{"ts": "2026-12-06T15:49:08.923130Z", "totalRegisteredCameras": 171, "totalIntegratedCameras": 722, "totalOwnedCameras": 596, "totalSharedCameras": 126, "totalMaxCameras": 6000, "subscribedCameras": 485}
