@@ -7,7 +7,7 @@
   "settings": {
     "timezone": "America/New_York",
     "allowSsss": true,
-    "isSsssTipAnonymous": false,
+    "isSsssTipAnonymous": true,
     "splashScreenFilename": null,
     "city": null,
     "state": "FL"

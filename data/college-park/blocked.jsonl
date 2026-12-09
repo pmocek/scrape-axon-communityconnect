@@ -93,3 +93,4 @@
 {"ts": "2026-12-06T15:49:22.559699Z", "endpoint": "organization", "error": "'NoneType' object has no attribute 'get'"}
 {"ts": "2026-12-07T19:56:17.275080Z", "endpoint": "organization", "error": "'NoneType' object has no attribute 'get'"}
 {"ts": "2026-12-08T18:48:27.233602Z", "endpoint": "organization", "error": "'NoneType' object has no attribute 'get'"}
+{"ts": "2026-12-09T21:22:43.840593Z", "endpoint": "organization", "error": "'NoneType' object has no attribute 'get'"}
