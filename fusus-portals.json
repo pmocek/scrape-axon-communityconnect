@@ -1584,9 +1584,9 @@
     "image": "https://cdn.schema.io/fusus-atlanta/636e794da29dfe0012fa3232/7d08b18f70d224342f9eeb068cde2185?width=1600&height=800"
   },
   {
-    "id": "martin-co-reg",
+    "id": "martin-co",
     "title": "Connect Martin County",
-    "url": "https://martinconnectregistry.org",
+    "url": "https://martinconnect.org",
     "location": {
       "city": "Martin County",
       "state": "FL",
@@ -1600,9 +1600,9 @@
     "image": "https://cdn.swell.store/fusus-atlanta/66f32329bd349000124b8f2e/9adf72d16629f7ee20c9e55ffc5b4c9c/background.jpg"
   },
   {
-    "id": "martin-co",
+    "id": "martin-co-reg",
     "title": "Connect Martin County",
-    "url": "https://martinconnect.org",
+    "url": "https://martinconnectregistry.org",
     "location": {
       "city": "Martin County",
       "state": "FL",
@@ -3991,8 +3991,8 @@
       "city": "Salisbury",
       "state": "NC",
       "coords": {
-        "lat": 35.66858,
-        "lng": -80.46916
+        "lat": 35.66866,
+        "lng": -80.46656
       }
     },
     "registry": "https://salisburypdnc.fususregistry.com/camera-registry",

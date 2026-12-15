@@ -1991,9 +1991,9 @@
         ]
       },
       "properties": {
-        "id": "martin-co-reg",
+        "id": "martin-co",
         "title": "Connect Martin County",
-        "url": "https://martinconnectregistry.org",
+        "url": "https://martinconnect.org",
         "city": "Martin County",
         "state": "FL",
         "registry": "https://martincountyso.fususregistry.com/camera-registry",
@@ -2011,9 +2011,9 @@
         ]
       },
       "properties": {
-        "id": "martin-co",
+        "id": "martin-co-reg",
         "title": "Connect Martin County",
-        "url": "https://martinconnect.org",
+        "url": "https://martinconnectregistry.org",
         "city": "Martin County",
         "state": "FL",
         "registry": "https://martincountyso.fususregistry.com/camera-registry",
@@ -4986,8 +4986,8 @@
       "geometry": {
         "type": "Point",
         "coordinates": [
-          -80.46916,
-          35.66858
+          -80.46656,
+          35.66866
         ]
       },
       "properties": {
