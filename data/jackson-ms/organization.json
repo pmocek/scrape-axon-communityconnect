@@ -1,11 +1,11 @@
 {
   "id": "c6ce270c-597c-40fa-b547-2622a46c41f9",
-  "name": "Jackson PD - MS",
+  "name": "Jackson Police Dept. - MS",
   "publicName": "Jackson Police Department",
   "logoUrl": "https://fususone-storage-prod-fusus-com.s3-fips.us-gov-west-1.amazonaws.com/jackson%20pd%20-%20ms/logos/8601d98e-4b72-4db2-be96-68d7156f4a1e.jpg",
   "supportUrl": null,
   "settings": {
-    "timezone": "US/Central",
+    "timezone": "America/Chicago",
     "allowSsss": true,
     "isSsssTipAnonymous": false,
     "splashScreenFilename": null,
