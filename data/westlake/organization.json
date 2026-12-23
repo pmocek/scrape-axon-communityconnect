@@ -21,7 +21,7 @@
   "backgroundUrl": null,
   "registryRedirectUrl": null,
   "registryContent": false,
-  "allowRegistry": false,
+  "allowRegistry": true,
   "registryHasMou": true,
   "registryRequireEmailConfirmation": false
 }
